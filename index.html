@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Exploring Cities in India | Premium School Project</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  color:#fff;
+  line-height:1.7;
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  background:
+    linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url("https://images.unsplash.com/photo-1524492412937-b28074a5d7da");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+}
+.hero h1{
+  font-size:4rem;
+  font-weight:800;
+  background:linear-gradient(45deg,#f9d423,#ff4e50);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+.hero p{
+  font-size:1.4rem;
+  margin-top:20px;
+  max-width:900px;
+}
+
+/* NAV */
+nav{
+  position:sticky;
+  top:0;
+  background:rgba(0,0,0,.9);
+  z-index:1000;
+}
+nav ul{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  list-style:none;
+}
+nav a{
+  color:#f9d423;
+  text-decoration:none;
+  padding:15px 25px;
+  font-weight:600;
+}
+nav a:hover{
+  background:linear-gradient(45deg,#f9d423,#ff4e50);
+  color:#000;
+}
+
+/* SECTION */
+.container{
+  max-width:1300px;
+  margin:auto;
+  padding:50px 30px;
+}
+section{
+  margin:70px 0;
+  background:rgba(255,255,255,.08);
+  padding:60px;
+  border-radius:30px;
+}
+section h2{
+  font-size:3rem;
+  text-align:center;
+  margin-bottom:30px;
+  background:linear-gradient(45deg,#f9d423,#ff4e50);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+/* CITY */
+.city{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:center;
+}
+.city img{
+  width:100%;
+  height:350px;
+  object-fit:cover;
+  border-radius:25px;
+}
+.city p{
+  font-size:1.2rem;
+}
+
+/* CONTACT */
+.contact-box{
+  text-align:center;
+  font-size:1.2rem;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:30px;
+  background:#000;
+  margin-top:50px;
+}
+
+/* MOBILE */
+@media(max-width:900px){
+  .city{grid-template-columns:1fr}
+  .hero h1{font-size:2.5rem}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HOME -->
+<div id="home" class="hero">
+<h1>Exploring Cities in India</h1>
+<p>
+India is a land of rich heritage, cultural diversity, historical monuments and modern cities.
+This premium project highlights India’s most famous cities with history, beauty and importance.
+</p>
+</div>
+
+<!-- NAVIGATION -->
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About India</a></li>
+<li><a href="#delhi">Delhi</a></li>
+<li><a href="#jaipur">Jaipur</a></li>
+<li><a href="#mumbai">Mumbai</a></li>
+<li><a href="#agra">Agra</a></li>
+<li><a href="#goa">Goa</a></li>
+<li><a href="#varanasi">Varanasi</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<div class="container">
+
+<!-- ABOUT INDIA -->
+<section id="about">
+<h2>About India</h2>
+<p style="font-size:1.3rem;text-align:center;max-width:1000px;margin:auto;">
+India is one of the oldest civilizations in the world with a history of more than 5,000 years.
+It is known for unity in diversity, multiple languages, religions and traditions.
+India has beautiful landscapes ranging from mountains to beaches.
+The country is also famous for yoga, Ayurveda, festivals and delicious cuisine.
+</p>
+</section>
+
+<!-- DELHI -->
+<section id="delhi">
+<h2>Delhi – The Capital of India</h2>
+<div class="city">
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Red_Fort_in_Delhi_03-2016.jpg"
+     alt="Red Fort, Delhi">
+<p>
+Delhi is the capital city of India and has been the center of power for many centuries.
+It is famous for historical monuments like Red Fort, Qutub Minar and India Gate.
+Delhi represents a perfect blend of ancient history and modern lifestyle.
+It is also known for its street food, markets and cultural diversity.
+</p>
+</div>
+</section>
+
+<!-- JAIPUR -->
+<section id="jaipur">
+<h2>Jaipur – The Pink City</h2>
+<div class="city">
+<img src="https://images.unsplash.com/photo-1603262110263-fb0112e7cc33" alt="Hawa Mahal Jaipur">
+<p>
+Jaipur is the capital of Rajasthan and is known as the Pink City of India.
+The city is famous for its royal palaces, forts and rich Rajasthani culture.
+Hawa Mahal and Amber Fort are major tourist attractions.
+Jaipur reflects the grandeur of India’s royal heritage.
+</p>
+</div>
+</section>
+
+<!-- MUMBAI -->
+<section id="mumbai">
+<h2>Mumbai – The City of Dreams</h2>
+<div class="city">
+<img src="https://images.unsplash.com/photo-1570168007204-dfb528c6958f" alt="Gateway of India Mumbai">
+<p>
+Mumbai is the financial capital of India and home to Bollywood.
+It is known for fast life, tall buildings and Marine Drive.
+Gateway of India is one of its most famous landmarks.
+Mumbai symbolizes ambition, opportunities and modern India.
+</p>
+</div>
+</section>
+
+<!-- AGRA -->
+<section id="agra">
+<h2>Agra – The City of Taj Mahal</h2>
+<div class="city">
+<img src="https://images.unsplash.com/photo-1548013146-72479768bada" alt="Taj Mahal Agra">
+<p>
+Agra is famous worldwide for the Taj Mahal, one of the Seven Wonders of the World.
+It was built by Emperor Shah Jahan in memory of his wife Mumtaz Mahal.
+The city represents Mughal architecture and love.
+Agra is an important tourist destination in India.
+</p>
+</div>
+</section>
+
+<!-- GOA -->
+<section id="goa">
+<h2>Goa – The Beach Paradise</h2>
+<div class="city">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="Goa Beach">
+<p>
+Goa is known for its beautiful beaches, nightlife and Portuguese culture.
+It is one of the most popular tourist destinations in India.
+Goa offers water sports, sea food and scenic views.
+The relaxed lifestyle attracts visitors from all over the world.
+</p>
+</div>
+</section>
+
+<!-- VARANASI -->
+<section id="varanasi">
+<h2>Varanasi – The Spiritual Capital</h2>
+<div class="city">
+<img src="https://images.unsplash.com/photo-1606298855672-3efb63017be8" alt="Varanasi Ghats">
+<p>
+Varanasi is one of the oldest living cities in the world.
+It is situated on the banks of the holy River Ganga.
+People come here for spiritual peace and religious rituals.
+The Ganga Aarti is a major attraction of the city.
+</p>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact & Project Details</h2>
+<div class="contact-box">
+<p><b>Student Name:</b> Aarav Gupta</p>
+<p><b>Class:</b> 10th</p>
+<p><b>Subject:</b> Computer / IT</p>
+<p><b>Teacher:</b> Desh Deepak Yadav Sir</p>
+<p><b>School Project – 2026</b></p>
+</div>
+</section>
+
+</div>
+
+<footer>
+<p>© 2026 | Exploring Cities in India | Premium School Project</p>
+</footer>
+
+</body>
+</html>
